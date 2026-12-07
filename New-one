@@ -1,38 +1,38 @@
 NKCloudDBOps
 Cloud Database Operations, Troubleshooting, Performance Tuning, Automation & HA/DR
 
-Practical cloud and on-premises database engineering expertise based on real-world production experience.
+Practical cloud and on-premises database engineering expertise built on real-world production experience.
 
-Supporting Database Administrators (DBAs), Cloud Engineers, Site Reliability Engineers (SREs), and IT Operations teams with enterprise database solutions, performance optimization, and high availability architectures.
+Supporting Database Administrators (DBAs), Cloud Engineers, Site Reliability Engineers (SREs), and IT Operations teams with enterprise-grade database solutions, performance optimization, automation, and high availability architectures.
 
 Technologies & Platforms
 AWS RDS ⭐⭐⭐⭐⭐
 Amazon RDS for MySQL
 Amazon RDS for Microsoft SQL Server
 Amazon RDS for PostgreSQL
-CloudWatch Monitoring & Alerting
+Amazon CloudWatch Monitoring & Alerting
 Backup & Recovery
 Multi-AZ Deployments
 High Availability & Disaster Recovery (HA/DR)
 Performance Tuning & Cost Optimization
 Microsoft SQL Server (MSSQL) ⭐⭐⭐⭐⭐
-Architecture Design
+Architecture Design & Implementation
 Always On Availability Groups
 Replication & Log Shipping
-Performance Tuning
+Performance Tuning & Query Optimization
 Backup & Recovery
 Index Optimization
 Deadlock Analysis & Troubleshooting
 MySQL ⭐⭐⭐⭐⭐
-Architecture Design
+Database Architecture Design
 Replication Administration
 Performance Tuning
 Slow Query Analysis
-High Availability Solutions
+High Availability (HA) Solutions
 Backup & Recovery
 PostgreSQL ⭐⭐⭐⭐
 Administration & Monitoring
-Replication
+Replication Management
 Query Optimization
 Vacuum & Autovacuum Tuning
 Backup & Recovery
@@ -46,9 +46,9 @@ Core Expertise
 
 ✅ Database Monitoring & Alerting
 
-✅ Automation & Operational Efficiency
+✅ Automation & Operational Excellence
 
-✅ High Availability & Disaster Recovery
+✅ High Availability & Disaster Recovery (HA/DR)
 
 ✅ Root Cause Analysis (RCA)
 
@@ -60,18 +60,22 @@ Core Expertise
 
 Focus Areas
 AWS Database Services
-Microsoft SQL Server
+Microsoft SQL Server Administration
 MySQL Administration
 PostgreSQL Administration
 Database Security & Compliance
-Production Support
+Production Support & Troubleshooting
 Database Automation
 Disaster Recovery Planning
 About
 
-NKCloudDBOps is focused on sharing practical knowledge, operational experience, troubleshooting guides, database best practices, and cloud database solutions for enterprise environments.
+NKCloudDBOps is dedicated to sharing practical database administration knowledge, troubleshooting techniques, performance tuning strategies, cloud database operations expertise, and best practices gained from managing enterprise production environments.
 
 Contact
 Get in Touch
 
 📧 Email: support.nkclouddbops@gmail.com
+
+🐙 GitHub: https://github.com/NKCloudDBOps
+
+🌐 Website: https://nkclouddbops.github.io/
